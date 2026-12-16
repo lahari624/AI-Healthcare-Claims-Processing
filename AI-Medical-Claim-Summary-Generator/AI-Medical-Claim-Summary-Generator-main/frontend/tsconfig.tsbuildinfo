@@ -1,0 +1,1 @@
+{"root":["./src/App.tsx","./src/main.tsx","./src/components/DocumentUploadZone.tsx","./src/components/StatusBadge.tsx","./src/components/TopNav.tsx","./src/lib/api-claims.ts","./src/lib/api-client.ts","./src/pages/ClaimDetailPage.tsx","./src/pages/ClaimsListPage.tsx","./src/pages/HomePage.tsx","./src/types/index.ts"],"version":"5.9.3"}
